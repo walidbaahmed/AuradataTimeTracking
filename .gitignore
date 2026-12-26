@@ -1,0 +1,7 @@
+.env
+*.sqlite3
+emails_locaux/
+staticfiles/
+__pycache__/
+.venv/
+.pytest_cache/
